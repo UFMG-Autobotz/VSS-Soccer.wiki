@@ -13,3 +13,4 @@ DC Current VCC and GND Pins...... 200.0 mA
 2 GND pins: Means these Arduinos can Sink a total of 400 mA
 
 Only the 32 pin surface mount packages (UNO Surface-Mount version) have 2 VCC pins. 
+
