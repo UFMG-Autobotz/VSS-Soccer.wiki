@@ -4,7 +4,8 @@ The h-bridge the controls two motors with speed control.
 
 ## Library
 
-This library was designed specifically to the ln298 IC, but it will probably work in similar ICs. 
+This [Arduino library](https://github.com/UFMG-Autobotz/VSS-Soccer/tree/master/L298n) was designed specifically to the ln298 IC, but it will probably work in similar ICs.  
+ 
 *The enable pins must be PWM pins.*
 
  Signals | ln298 PIN | 
@@ -16,4 +17,3 @@ This library was designed specifically to the ln298 IC, but it will probably wor
 | IN4 |                4 |   
 | EN2 |                ~3 |        
 
-[Arduino library](https://github.com/UFMG-Autobotz/VSS-Soccer/tree/master/L298n )
