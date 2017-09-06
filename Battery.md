@@ -1,6 +1,8 @@
 # Icr 18650 28a
 
-Nominal voltage: 3.75v  
+Nominal voltage: 3.75v
+Nominal current: 2800mA
+  
 Charging voltage: 4.3 (+-3v)  
 Charging current: 1400mA  
 Standart charging time: 3 hours  
