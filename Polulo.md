@@ -7,4 +7,4 @@ Voltage | Strenght | Current
 
 ## Links
 
-Pololu gear motors category: https://www.pololu.com/category/60/micro-metal-gearmotors
+[Oficial polulo site](https://www.pololu.com/category/60/micro-metal-gearmotors)
