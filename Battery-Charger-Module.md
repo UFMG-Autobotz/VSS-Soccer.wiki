@@ -1,3 +1,5 @@
+# TP4056
+
 Preset 4.2V Charge Voltage with 1.5% accuracy.  
 Charging current (programmable): 1000mA
 
