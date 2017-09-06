@@ -1,9 +1,9 @@
 # Pololu
 
-Voltage | Strenght | Current
+Voltage |  Current |Strenght | RPM
 --------|----------|------------
-6v |LowPower| 360-ma  
-6v |MediumPower| 700-ma  
+6v | 360-ma  |LowPower|
+6v | 700-ma  |MediumPower|
 
 ## Links
 
