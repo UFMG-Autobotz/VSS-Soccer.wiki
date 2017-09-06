@@ -16,4 +16,4 @@ This library was designed specifically to the ln298 IC, but it will probably wor
 | IN4 |                4 |   
 | EN2 |                ~3 |        
 
-Library used (Arduino): https://github.com/UFMG-Autobotz/VSS-Soccer/tree/master/L298n 
+[Arduino library](https://github.com/UFMG-Autobotz/VSS-Soccer/tree/master/L298n )
