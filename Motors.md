@@ -1,4 +1,4 @@
-# Polulo
+# Pololu
 
 Voltage | Strenght | Current
 --------|----------|------------
@@ -7,4 +7,4 @@ Voltage | Strenght | Current
 
 ## Links
 
-[Oficial polulo site](https://www.pololu.com/category/60/micro-metal-gearmotors)
+[Oficial pololu site](https://www.pololu.com/category/60/micro-metal-gearmotors)
