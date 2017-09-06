@@ -1,7 +1,9 @@
 # Pololu
 
-6v LP 360-ma
-6v MP 700-ma
+Voltage | Strenght | Current
+--------|----------|------------
+6v |LowPower| 360-ma  
+6v |MediumPower| 700-ma  
 
 ## Links
 
