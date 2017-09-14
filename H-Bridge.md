@@ -17,6 +17,10 @@ This [Arduino library](https://github.com/UFMG-Autobotz/VSS-Soccer/tree/master/L
 | IN4 |                4 |   
 | EN2 |                ~3 |        
 
+## Tips
+
+When the jumper is open, we're using the optional 5V supply. There is an internal one, you just have to close the jumper to use it.
+
 ## Links
 
 [Datasheet](https://www.sparkfun.com/datasheets/Robotics/L298_H_Bridge.pdf)
